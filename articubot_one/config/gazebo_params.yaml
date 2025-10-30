@@ -1,0 +1,13 @@
+# gazebo_params.yaml
+gazebo:
+  ros__parameters:
+    use_sim_time: true
+    publish_rate: 50.0
+    physics:
+      real_time_update_rate: 1000.0
+      max_step_size: 0.001
+    gravity:
+      x: 0.0
+      y: 0.0
+      z: -9.81
+
